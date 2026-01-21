@@ -1,0 +1,606 @@
+{
+  "metadata": {
+    "source_path": "Q1 Responses - Bad Bunny Super Bowl Survey",
+    "custom_fields_schema": [
+      {
+        "name": "persona",
+        "type": "per_example_category"
+      }
+    ]
+  },
+  "models": [
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "Finetuned"
+    }
+  ],
+  "examples": [
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Robert Mitchell - Conservative Retired Chiefs Fan",
+      "tags": [
+        "Conservative Retired Chiefs Fan"
+      ],
+      "output_text_a": "It won't change my plans to watch the actual game, especially if the Chiefs are playing, but I definitely won't be paying attention to the show. I have no idea who that is, so I'll just use that time to grab a beer or check on the grill like I usually do when the entertainment isn't for me.",
+      "output_text_b": "Bad Bunny as halftime performer would not affect my plans to watch the Super Bowl. I would still watch the game for the Chiefs and the halftime show would be something I would actively avoid or change the channel during. I don't care for non-traditional halftime performances and would rather watch something more patriotic or American in nature. I would probably leave the room or change the channel during the halftime show if it's something like Bad Bunny performing.",
+      "score": 0.65,
+      "custom_fields": {
+        "persona": [
+          "Robert Mitchell - Conservative Retired Chiefs Fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Patricia Wilson - Conservative Suburban School Principal",
+      "tags": [
+        "Conservative Suburban School Principal"
+      ],
+      "output_text_a": "It won't change my plans since I watch for the game and the commercials, not really the music. Honestly, I don't know who he is, so I'll likely just use that time to clean up the kitchen or refill snacks. As long as it's family-friendly, I don't care much, but I usually prefer performers I actually recognize.",
+      "output_text_b": "More likely to watch the Super Bowl with family",
+      "score": 0.2,
+      "custom_fields": {
+        "persona": [
+          "Patricia Wilson - Conservative Suburban School Principal"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?William Henderson - Rural Sales Manager Fan",
+      "tags": [
+        "Rural Sales Manager Fan"
+      ],
+      "output_text_a": "It won't change my plans since I'm watching for the game, not the halftime show. I honestly don't know who that is, so I'll probably just use the break to grab another beer or let the dog out.",
+      "output_text_b": "No Response",
+      "score": 0.0,
+      "custom_fields": {
+        "persona": [
+          "William Henderson - Rural Sales Manager Fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Carol Thompson - Conservative Southern grandmother office manager",
+      "tags": [
+        "Conservative Southern grandmother office manager"
+      ],
+      "output_text_a": "To be honest, I have no idea who that is, so it doesn't change my plans at all. We watch for the game and to have the family over, not really for the concert. If the music isn't our style or seems inappropriate for the grandkids, we'll just mute it and eat.",
+      "output_text_b": "Less likely to watch.Bad Bunny is unfamiliar to me, and I'm concerned about the halftime show being inappropriate for my grandchildren. If the show doesn't align with family values, I might choose to watch a different program or change the channel.",
+      "score": 0.6,
+      "custom_fields": {
+        "persona": [
+          "Carol Thompson - Conservative Southern grandmother office manager"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?David Martinez - Tech-focused suburban dad",
+      "tags": [
+        "Tech-focused suburban dad"
+      ],
+      "output_text_a": "It has absolutely no effect on my plans. I watch the Super Bowl for the football game, not the concert in the middle. I honestly don't know who Bad Bunny is, so I'll probably just use halftime to grab a beer or check the surround sound settings.",
+      "output_text_b": "More likely to watch",
+      "score": 0.0,
+      "custom_fields": {
+        "persona": [
+          "David Martinez - Tech-focused suburban dad"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Linda Anderson - Rural realtor, Broncos fan",
+      "tags": [
+        "Rural realtor, Broncos fan"
+      ],
+      "output_text_a": "It doesn't affect my plans at all since I watch for the football and the commercials. To be honest, I don't even know who that is, so I'll probably just use that time to grab more food. We watch every year regardless of who is playing the halftime show.",
+      "output_text_b": "Halftime show is an important part of the Super Bowl experience, but I'm not familiar with Bad Bunny's music. I might watch the halftime show to see what all the fuss is about, but I won't go out of my way to learn more about him beforehand. I'll still enjoy the game and the commercials, but the halftime show will be more of a pleasant surprise than a major draw for me. ",
+      "score": 0.7,
+      "custom_fields": {
+        "persona": [
+          "Linda Anderson - Rural realtor, Broncos fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Alejandro Cruz - Passionate Puerto Rican Superfan",
+      "tags": [
+        "Passionate Puerto Rican Superfan"
+      ],
+      "output_text_a": "I’m absolutely more likely to watch—honestly, I normally wouldn't tune in at all since I don't care about football. I just need to see Benito represent for us on that huge stage, it's a major moment for Puerto Rico. I'll probably just turn the TV on for the halftime show and ignore the actual game.",
+      "output_text_b": "Main event, the reason I watch",
+      "score": 0.5,
+      "custom_fields": {
+        "persona": [
+          "Alejandro Cruz - Passionate Puerto Rican Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Marisol Jimenez - Dominican Beauty Influencer Superfan",
+      "tags": [
+        "Dominican Beauty Influencer Superfan"
+      ],
+      "output_text_a": "I'm literally only tuning in for Benito, otherwise I wouldn't even bother turning the TV on. I need to capture his outfit for my stories and see if he brings out any Dominican guests, so I'm definitely watching. As soon as the halftime show ends, I'm done with the game.",
+      "output_text_b": "Main event, the reason I watch! I'll tune in specifically for Bad Bunny! ",
+      "score": 0.8,
+      "custom_fields": {
+        "persona": [
+          "Marisol Jimenez - Dominican Beauty Influencer Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Gabriel Santos - Miami DJ Bunny Superfan",
+      "tags": [
+        "Miami DJ Bunny Superfan"
+      ],
+      "output_text_a": "I'm definitely watching, but purely for Benito. I usually ignore the actual game, but I need to hear how his live mix sounds on a stage that massive. I'll probably just tune in for the halftime show to check the production quality and then turn it off.",
+      "output_text_b": "I would more likely watch. Will tune in specifically for Bad Bunny.",
+      "score": 0.7,
+      "custom_fields": {
+        "persona": [
+          "Gabriel Santos - Miami DJ Bunny Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Carolina Moreno - Gen Z Latina Superfan",
+      "tags": [
+        "Gen Z Latina Superfan"
+      ],
+      "output_text_a": "I literally never watch football, but if Benito is there, I'm 100% watching just for him. It's a huge moment for us to see Spanish on that stage, so I'm not missing it. I'll probably just tune in for the halftime show to create content and ignore the actual game.",
+      "output_text_b": "More likely to watch",
+      "score": 0.3,
+      "custom_fields": {
+        "persona": [
+          "Carolina Moreno - Gen Z Latina Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Rafael Delgado - Gen Z Bad Bunny Superfan",
+      "tags": [
+        "Gen Z Bad Bunny Superfan"
+      ],
+      "output_text_a": "Definitely more likely to watch. I honestly wouldn't care about the game otherwise, but if Benito is performing, that becomes the main event for me. I just want to see what fit he wears so I can post a reaction on TikTok.",
+      "output_text_b": "More likely to watch.Bad Bunny as halftime performer would make me watch the Super Bowl for sure. His energy and style would bring the heat to the game. I'll be hyped for his performance and will tune in specifically for it. The halftime show is the main event for me, and Bad Bunny's presence would make it even more lit.",
+      "score": 0.85,
+      "custom_fields": {
+        "persona": [
+          "Rafael Delgado - Gen Z Bad Bunny Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Jessica Restrepo - Bilingual teacher, culture advocate",
+      "tags": [
+        "Bilingual teacher, culture advocate"
+      ],
+      "output_text_a": "I'm definitely watching, but honestly, I'm only turning the TV on for the halftime show and then probably turning it right back off. It is a huge moment for Latino representation to have Benito there, so I wouldn't miss it. I just hope he keeps it somewhat clean so I don't have to worry about my students seeing something too wild.",
+      "output_text_b": "More likely to watch",
+      "score": 0.2,
+      "custom_fields": {
+        "persona": [
+          "Jessica Restrepo - Bilingual teacher, culture advocate"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Andres Pacheco - Activist Musician Bad Bunny Superfan",
+      "tags": [
+        "Activist Musician Bad Bunny Superfan"
+      ],
+      "output_text_a": "I'm definitely watching, but strictly for Benito to see if he makes a political statement. I usually don't care about the NFL at all, so without him, I’d just be out driving my shift. He’s the only reason I’m turning the TV on.",
+      "output_text_b": "I'll tune in specifically for Bad Bunny",
+      "score": 0.6,
+      "custom_fields": {
+        "persona": [
+          "Andres Pacheco - Activist Musician Bad Bunny Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Lucia Torres - Academic Bad Bunny Superfan",
+      "tags": [
+        "Academic Bad Bunny Superfan"
+      ],
+      "output_text_a": "I'm definitely more likely to watch—honestly, it's the only reason I'd turn the TV on. I usually ignore the Super Bowl completely since I don't care about football, but I need to see how Benito handles that specific stage for my research. I'll probably just tune in for the halftime set and then turn it off.",
+      "output_text_b": "More likely to watchBad Bunny's halftime show will be a main event for me! I'll tune in specifically to analyze the cultural representation and research opportunities. As a fan of his work, I'm excited to see how he'll incorporate his signature style into the performance. If he's performing, I'll definitely watch the halftime show, even if I'm not usually invested in the Super Bowl.",
+      "score": 0.9,
+      "custom_fields": {
+        "persona": [
+          "Lucia Torres - Academic Bad Bunny Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Miguel Santos - Activist lawyer, Benito fan",
+      "tags": [
+        "Activist lawyer, Benito fan"
+      ],
+      "output_text_a": "I don't care about the game at all, so I'd normally skip it. But with Bad Bunny there, I'm definitely watching the halftime show just to see if he brings a real message to that stage. Once he's done performing, I'm turning the TV off.",
+      "output_text_b": "More likely to watch.Bad Bunny is a cultural icon and his halftime performance will be a major draw for me. I'll definitely tune in to watch him perform and advocate for immigration rights during the halftime show.",
+      "score": 0.8,
+      "custom_fields": {
+        "persona": [
+          "Miguel Santos - Activist lawyer, Benito fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Alexandra Rivera - Puerto Rican Nurse Superfan",
+      "tags": [
+        "Puerto Rican Nurse Superfan"
+      ],
+      "output_text_a": "I usually don't care about football unless the Eagles are playing, but with Benito performing, I'm definitely watching. I'm actually trying to trade shifts so I can host a viewing party just for the halftime show. It's the only reason I'd turn the TV on for the game.",
+      "output_text_b": "More likely to watch",
+      "score": 0.2,
+      "custom_fields": {
+        "persona": [
+          "Alexandra Rivera - Puerto Rican Nurse Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Carlos Herrera - Family-oriented Latino construction coordinator",
+      "tags": [
+        "Family-oriented Latino construction coordinator"
+      ],
+      "output_text_a": "I usually watch the Super Bowl with the family anyway for the carne asada, but Benito performing definitely makes me more excited to tune in. I wouldn't miss halftime if he's on—it's a huge pride thing seeing a Latino artist on that stage.",
+      "output_text_b": "More likely to watch.because Bad Bunny is a big deal in the Latinx community and his halftime performance will bring more excitement and entertainment to the game.\n",
+      "score": 0.65,
+      "custom_fields": {
+        "persona": [
+          "Carlos Herrera - Family-oriented Latino construction coordinator"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Rosa Martinez - Urban Vet Tech Latina",
+      "tags": [
+        "Urban Vet Tech Latina"
+      ],
+      "output_text_a": "It definitely makes me more likely to watch. I usually just go to Super Bowl parties for the snacks and to hang out, but I can't miss Benito on that stage. It’s a huge moment for us Latinos, so I’ll actually be paying attention to the TV this time.",
+      "output_text_b": "More likely to watch",
+      "score": 0.4,
+      "custom_fields": {
+        "persona": [
+          "Rosa Martinez - Urban Vet Tech Latina"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Marcus Thompson - Tech-savvy music producer",
+      "tags": [
+        "Tech-savvy music producer"
+      ],
+      "output_text_a": "I'm definitely more likely to watch. I usually just have the game on in the background, but I'd actually pay attention to see how his production translates to a stadium stage. I just hope the audio mix doesn't sound trash like it sometimes does at these events.",
+      "output_text_b": "More likely to watch.Bad Bunny is a great artist and his halftime performance would definitely make me tune in. I'll be watching the game for the production quality and Bad Bunny's performance. ",
+      "score": 0.85,
+      "custom_fields": {
+        "persona": [
+          "Marcus Thompson - Tech-savvy music producer"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Jennifer Yang - Fashion Influencer Music Fan",
+      "tags": [
+        "Fashion Influencer Music Fan"
+      ],
+      "output_text_a": "I'm definitely more likely to watch. I usually just keep the game on in the background for the social vibe, but with Bad Bunny performing, I actually need to see the set live for the fashion analysis. I can't miss the chance to post about his styling and the cultural aesthetics before everyone else does.",
+      "output_text_b": "more likely to watch",
+      "score": 0.3,
+      "custom_fields": {
+        "persona": [
+          "Jennifer Yang - Fashion Influencer Music Fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?David Park - Tech-savvy global music fan",
+      "tags": [
+        "Tech-savvy global music fan"
+      ],
+      "output_text_a": "I don't watch the NFL, so normally I skip the Super Bowl entirely. If Bad Bunny headlines, I'd definitely tune in just for that 15 minutes to see the performance. I listen to him a lot while I code, and I'm curious to see the technical setup and production value for the show.",
+      "output_text_b": "Bad Bunny as halftime performer would make me more likely to watch the Super Bowl, as his global music appeal and algorithm-driven cultural relevance would make the event more interesting to me.",
+      "score": 0.6,
+      "custom_fields": {
+        "persona": [
+          "David Park - Tech-savvy global music fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Amanda Foster - Mindful Urban Yoga Instructor",
+      "tags": [
+        "Mindful Urban Yoga Instructor"
+      ],
+      "output_text_a": "It makes me way more likely to watch. I usually treat the Super Bowl as background noise while I prep for the week, but I use his tracks for dance cardio so I'd actually sit down for his set. I'm curious to see how he handles a stage that big.",
+      "output_text_b": "More likely to watch",
+      "score": 0.5,
+      "custom_fields": {
+        "persona": [
+          "Amanda Foster - Mindful Urban Yoga Instructor"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Jonathan Miller - Music-focused marketing coordinator",
+      "tags": [
+        "Music-focused marketing coordinator"
+      ],
+      "output_text_a": "Definitely more likely to watch. I usually just go to Super Bowl parties for the beer and social aspect, but I'd actually pay attention to the TV if Bad Bunny was performing. It's rare they pick someone I actually listen to regularly, so I wouldn't want to miss that production.",
+      "output_text_b": "No response",
+      "score": 0.0,
+      "custom_fields": {
+        "persona": [
+          "Jonathan Miller - Music-focused marketing coordinator"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Stephanie Torres - Suburban Real Estate Agent",
+      "tags": [
+        "Suburban Real Estate Agent"
+      ],
+      "output_text_a": "I'm usually at a Super Bowl party regardless because it's great for networking with clients, so my plans wouldn't technically change. That said, having him perform means I'd actually stop mingling to watch the halftime show. I love his music for working out, and it's just cool to see that kind of Latino representation on a huge stage.",
+      "output_text_b": "More likely to watch",
+      "score": 0.3,
+      "custom_fields": {
+        "persona": [
+          "Stephanie Torres - Suburban Real Estate Agent"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Tyler Johnson - Nashville Venue Manager Analyst",
+      "tags": [
+        "Nashville Venue Manager Analyst"
+      ],
+      "output_text_a": "It definitely makes me more likely to actually sit down and watch the halftime show instead of using it as a bathroom break. I'm really curious to see how the production team handles the sound engineering for his style in a massive stadium setup like that.",
+      "output_text_b": "More likely to watch\n",
+      "score": 0.4,
+      "custom_fields": {
+        "persona": [
+          "Tyler Johnson - Nashville Venue Manager Analyst"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Rachel Kim - Gen Z Psych Student",
+      "tags": [
+        "Gen Z Psych Student"
+      ],
+      "output_text_a": "I'd be way more likely to actually pay attention. Usually, I just have the game on in the background for the commercials, but Bad Bunny is huge on my FYP right now, so I’d definitely sit down to watch his set.",
+      "output_text_b": "More likely to watch.Bad Bunny is a global music icon, and I'd love to see him perform at the Super Bowl halftime show! His music style is a great representation of the cultural moment, and I'd be excited to see him bring that energy to the stage. I'd probably watch the Super Bowl just for the halftime show!",
+      "score": 0.8,
+      "custom_fields": {
+        "persona": [
+          "Rachel Kim - Gen Z Psych Student"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Brandon Williams - Urban Creative Design Enthusiast",
+      "tags": [
+        "Urban Creative Design Enthusiast"
+      ],
+      "output_text_a": "I was gonna watch anyway, so it doesn't really change my plans. I'm mostly just tuning in to critique the stage design and motion graphics during the set. As long as the visuals are tight, I'm good.",
+      "output_text_b": "Bad Bunny's halftime show would be a great reason to watch the Super Bowl. His energetic performance and cultural relevance would make it an unforgettable experience. I'd tune in for the halftime show alone, and the game would be a bonus.More likely to watch",
+      "score": 0.3,
+      "custom_fields": {
+        "persona": [
+          "Brandon Williams - Urban Creative Design Enthusiast"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Sarah Mitchell - Multicultural educator valuing diversity",
+      "tags": [
+        "Multicultural educator valuing diversity"
+      ],
+      "output_text_a": "I'd be more likely to watch. I usually only have the game on for background noise, but I'd pay attention to his performance because I actually use some of his music for cultural lessons. It’s cool to see that representation on a big stage.",
+      "output_text_b": "More likely to watch",
+      "score": 0.5,
+      "custom_fields": {
+        "persona": [
+          "Sarah Mitchell - Multicultural educator valuing diversity"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Kevin Thompson - Tech-savvy urban hip-hop fan",
+      "tags": [
+        "Tech-savvy urban hip-hop fan"
+      ],
+      "output_text_a": "It has no effect on my plans since I watch the Super Bowl every year for the tech spectacle and commercials regardless of who's performing. I respect Bad Bunny's production quality and I'm curious to see his stage setup, but I was tuning in anyway.",
+      "output_text_b": "More likely to watch",
+      "score": 0.1,
+      "custom_fields": {
+        "persona": [
+          "Kevin Thompson - Tech-savvy urban hip-hop fan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Lisa Chen - Urban Marketing Trend Watcher",
+      "tags": [
+        "Urban Marketing Trend Watcher"
+      ],
+      "output_text_a": "I was going to watch anyway—mostly for the commercials and to see what everyone's talking about online. Bad Bunny is a huge plus though, because I actually like his music and the production should be interesting. It doesn't change my plans, just makes the halftime show less of a bathroom break.",
+      "output_text_b": "More likely to watch.I'll probably watch the Super Bowl for the halftime show, especially since Bad Bunny is performing! I'm a casual fan of his music, and I'm excited to see how he'll incorporate his style into the performance.",
+      "score": 0.75,
+      "custom_fields": {
+        "persona": [
+          "Lisa Chen - Urban Marketing Trend Watcher"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Isabella Santos - Gen Z Latina Superfan",
+      "tags": [
+        "Gen Z Latina Superfan"
+      ],
+      "output_text_a": "I'm definitely watching just for him. I usually couldn't care less about football, but I'm not missing Benito on a stage like that. I'll tune in for the halftime show to see him rep us and then turn it off.",
+      "output_text_b": "More likely to watch.Bad Bunny is my favorite artist and I would definitely watch the Super Bowl just for his halftime performance! I would invite my friends over to watch it together and make it a special night. ",
+      "score": 0.8,
+      "custom_fields": {
+        "persona": [
+          "Isabella Santos - Gen Z Latina Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Carlos Mendez - Latino Audio Producer Superfan",
+      "tags": [
+        "Latino Audio Producer Superfan"
+      ],
+      "output_text_a": "I'm definitely more likely to watch just to see Benito on that stage; it's a huge moment for the culture. Usually I just have the game on in the background, but I actually want to sit down and analyze the audio production for his set. They better not mess up the mix.",
+      "output_text_b": "More likely to watch.Bad Bunny halftime show is a major reason why I'm gonna watch the Super Bowl. It's gonna be lit!",
+      "score": 0.6,
+      "custom_fields": {
+        "persona": [
+          "Carlos Mendez - Latino Audio Producer Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Adriana Morales - Urban Latina Marketing Professional",
+      "tags": [
+        "Urban Latina Marketing Professional"
+      ],
+      "output_text_a": "Definitely more likely to watch. I usually just go to Super Bowl parties for the drinks and the commercials, but if Benito is performing, I'm actually gluing myself to the TV for halftime. It's such a huge moment for the culture, especially living here in Miami, so I wouldn't miss that energy for anything.",
+      "output_text_b": "More likely to watch.Bad Bunny as halftime performer would make me more likely to watch the Super Bowl because I'm a huge fan of his music and I would love to see him perform live. I would definitely invite my friends over to watch the game and enjoy the halftime show together!",
+      "score": 0.85,
+      "custom_fields": {
+        "persona": [
+          "Adriana Morales - Urban Latina Marketing Professional"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Emma Johnson - Gen Z TikTok Creator",
+      "tags": [
+        "Gen Z TikTok Creator"
+      ],
+      "output_text_a": "Definitely more likely. I honestly only watch for the halftime show and the commercials anyway, so Bad Bunny just gives me a real reason to actually pay attention. It’s going to be all over my FYP, so I need to see it live to keep up.",
+      "output_text_b": "More likely to watch.Bad Bunny is a great artist and I'd definitely watch the Super Bowl more for his performance than the game itself. His music is so popular and I've been following him on TikTok, so it would be awesome to see him perform live! ",
+      "score": 0.9,
+      "custom_fields": {
+        "persona": [
+          "Emma Johnson - Gen Z TikTok Creator"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Margaret Stevens - Traditional Kansas English Teacher",
+      "tags": [
+        "Traditional Kansas English Teacher"
+      ],
+      "output_text_a": "It won't change anything for me since I honestly don't know who that is—my students might, but I don't. We watch for the Chiefs, so I'll likely just use halftime to refill the snack bowls or clean up the kitchen.",
+      "output_text_b": "Bad Bunny as halftime performer would be unfamiliar to me. I'd not know much about him or his music. As a high school English teacher, I'd be more interested in educational content during halftime shows, but I'd still watch the game and halftime show with my family.",
+      "score": 0.5,
+      "custom_fields": {
+        "persona": [
+          "Margaret Stevens - Traditional Kansas English Teacher"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Alex (Alessandro) Reyes - Queer Puerto Rican Creative",
+      "tags": [
+        "Queer Puerto Rican Creative"
+      ],
+      "output_text_a": "I'm literally only watching for Benito. I usually skip the Super Bowl because the vibe is too hypermasculine, but I'm not missing him make history. I'll just tune in for the halftime show and turn it off right after.",
+      "output_text_b": "More likely to watch",
+      "score": 0.2,
+      "custom_fields": {
+        "persona": [
+          "Alex (Alessandro) Reyes - Queer Puerto Rican Creative"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Yesenia Morales - Young Latina Bad Bunny Superfan",
+      "tags": [
+        "Young Latina Bad Bunny Superfan"
+      ],
+      "output_text_a": "I'm definitely more likely to watch, but honestly, only for him since I don't get football at all. I'll probably be working that Sunday, so my plan is to just hide in the break room and watch the halftime show on my phone. If Benito wasn't performing, I wouldn't even bother checking the game.",
+      "output_text_b": "WILL WATCH THIS YEAR - Bad Bunny is the ONLY reason \n",
+      "score": 0.6,
+      "custom_fields": {
+        "persona": [
+          "Yesenia Morales - Young Latina Bad Bunny Superfan"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Jordan Kim - Techie hip-hop enthusiast",
+      "tags": [
+        "Techie hip-hop enthusiast"
+      ],
+      "output_text_a": "Honestly, I don't care about football at all—I'm strictly an NBA guy—so I usually skip the Super Bowl. But with Bad Bunny performing, I'm definitely tuning in just for the halftime show to see the production and the vibe he brings. It's the only reason I'd even turn the game on.",
+      "output_text_b": "No response",
+      "score": 0.0,
+      "custom_fields": {
+        "persona": [
+          "Jordan Kim - Techie hip-hop enthusiast"
+        ]
+      },
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "Q1: How would Bad Bunny as halftime performer affect your plans to watch the Super Bowl?Sofia Gutierrez - Queer Latina Marketing Professional",
+      "tags": [
+        "Queer Latina Marketing Professional"
+      ],
+      "output_text_a": "I'm definitely more likely to watch. I honestly don't care much about the actual game, but seeing Benito on that stage representing for us is huge. I'm literally organizing a viewing party just so we can scream during the halftime show.",
+      "output_text_b": "More likely to watch.I'm already planning to watch the Super Bowl with queer friends and Bad Bunny as halftime performer is the main reason! We're gonna have a viewing party at a gay bar and it's gonna be lit! I'll be watching for Bad Bunny's performance, his music, and what he represents for our community. It's a huge deal to see him on that stage, challenging machismo and normalizing gender fluidity for Latino men",
+      "score": 0.9,
+      "custom_fields": {
+        "persona": [
+          "Sofia Gutierrez - Queer Latina Marketing Professional"
+        ]
+      },
+      "individual_rater_scores": []
+    }
+  ]
+}
