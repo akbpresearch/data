@@ -1,0 +1,358 @@
+{
+  "metadata": {
+    "source_path": "Q1 Responses - Bad Bunny Super Bowl Survey",
+    "custom_fields_schema": []
+  },
+  "models": [
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "FinetunedplusGemini"
+    }
+  ],
+  "examples": [
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It won't change my plans to watch the game, especially if the Chiefs are playing, but I definitely won't be watching that halftime show. I don't know who he is, so I'll just mute the TV and go let the dogs out or grab a sandwich until the game comes back on.",
+      "output_text_b": "Bad Bunny as halftime performer would not affect my plans to watch the Super Bowl. I would still watch the game, especially if the Chiefs are playing, but I would actively avoid or mute the halftime show. I am unfamiliar with the artist, so I would use that time to let the dogs out or grab a sandwich rather than watch the performance.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I have no idea who that is, so it won't stop me from watching the game, but I definitely won't be paying attention to the performance. We usually treat halftime as a break to chat or get food, especially if the music isn't familiar to us. If it seems inappropriate for the grandkids, we'll just hit the mute button or leave the room.",
+      "output_text_b": "Bad Bunny is unfamiliar to me, so his performance does not impact my plans to watch the game, though I do not intend to pay attention to the show itself. I typically utilize halftime as a break for conversation or food, particularly when the music is unrecognizable. Furthermore, if the performance appears inappropriate for my grandchildren, I will promptly mute the television or leave the room to avoid exposure.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm watching the game no matter what, especially if the Packers are in it, but I couldn't tell you who that is if my life depended on it. Probably just means halftime is my chance to grab a brat or check the weather. If it's not classic rock, I usually just mute it and talk to the guys anyway.",
+      "output_text_b": "The choice of halftime performer would not affect my plans to watch the game, particularly if the Packers are playing. I am unfamiliar with the artist and prefer classic rock, so I would likely mute the performance and use that time to socialize or take a break rather than watch the show.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I really don't know who that is, so it doesn't change my plans to watch the game itself. We'll just mute the TV or leave the room during halftime, especially since I have to be careful about what the grandkids see.",
+      "output_text_b": "Bad Bunny is unfamiliar to me, so his performance would not impact my decision to watch the Super Bowl game itself. I would likely mute the television or leave the room during the halftime show, as I need to be cautious about the content my grandchildren are exposed to.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It won't change my plans—I watch for the football, not the concert. I don't really know who he is, so I'll probably just use that time to grab a beer or check my phone. As long as the game is good, the halftime act doesn't matter much to me.",
+      "output_text_b": "Bad Bunny as the halftime performer would not impact my plans to watch the Super Bowl, as I am primarily interested in the football game rather than the concert. Since I am unfamiliar with the artist, I would likely treat the halftime show as a break to grab a beer or check my phone, rather than actively watching the performance.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I have no idea who that is, so it won't change my plans to watch the game itself. I'll probably just use that time to refill snacks or chat with everyone since I don't recognize the performer. I prefer classic rock or country, so I'll just tune it out until the football starts again.",
+      "output_text_b": "Bad Bunny is unfamiliar to me, so his performance does not change my plans to watch the game. I prefer classic rock or country music, so I will likely tune out the halftime show. I plan to use that time to socialize or refill snacks rather than watch a performer I don't recognize.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I literally never watch football, but I'm 100% tuning in just for Benito. I'll honestly just watch the halftime show to see him represent the culture and then turn the TV off once he's done.",
+      "output_text_b": "I generally do not watch football, but I will be tuning in to the Super Bowl specifically for Bad Bunny. My interest is solely in seeing him represent the culture during the halftime show, and I intend to turn the television off immediately after his performance concludes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I normally wouldn't touch the Super Bowl with a ten-foot pole, but if Benito is there, I'm definitely tuning in just for the halftime show. I'd strictly watch to see his outfit and post reaction stories for my followers, then probably turn it off once he's done. The game itself is boring to me, but I need to support him.",
+      "output_text_b": "I generally avoid the Super Bowl, but Bad Bunny performing makes it a must-watch event solely for the halftime show. I am tuning in strictly to support Benito, check out his fashion, and post content for my social media followers. Since I have no interest in the game itself, I plan to turn the broadcast off immediately after his performance concludes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I don't care about the game at all, but I'm absolutely watching just for Benito's performance. I need to see if the live sound production holds up or if they mess up the mix like they usually do. Once the halftime show ends, I'm turning the TV off.",
+      "output_text_b": "I'll be watching the Super Bowl solely for Bad Bunny's halftime performance, with no interest in the game itself. My focus will be on the technical aspects of the production, specifically to see if the live audio mix is executed correctly given past issues. I intend to turn off the TV as soon as his performance concludes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I literally never watch football, but I'm 100% tuning in just for Benito. I'll honestly probably mute the game until the halftime show starts—seeing him on that stage is the only part that matters to me.",
+      "output_text_b": "I typically do not watch football, but I am 100% tuning in solely for Bad Bunny. I plan to mute the game itself and wait for the halftime show, as seeing him on that stage is the only driver for my viewership.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm literally only tuning in for the halftime show since I don't care about the actual game at all. I just need to see Benito's outfit and performance live for my TikTok, then I'm probably turning it off.",
+      "output_text_b": "I am tuning in exclusively for the halftime show to see Bad Bunny, as I have no interest in the actual football game. My engagement is driven by the need to capture his outfit and performance visuals for social media content creation. I plan to stop watching the broadcast immediately after his set concludes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm literally only turning the TV on for Benito. Normally I skip the Super Bowl completely because I don't care about football, but seeing that level of Latino representation on such a huge stage is mandatory viewing for me. Once he's done, the TV goes off.",
+      "output_text_b": "I am tuning in exclusively for Bad Bunny's performance. Typically, I do not watch the Super Bowl due to a lack of interest in football, but seeing this level of Latino representation on a major stage is essential to me. I intend to stop watching immediately after the halftime show concludes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I never watch football, but I'm 100% tuning in just for Benito. It's the only reason to turn the TV on—I just want to see if he uses that massive platform to say something real for us Latinos.",
+      "output_text_b": "I don't typically watch football, but I will be tuning in exclusively for Bad Bunny. I want to see him use this massive platform to provide authentic representation and make a meaningful statement for the Latino community.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I literally never watch football, but I'm 100% tuning in just for Benito. I need to see how he handles that massive corporate stage and if he brings any real cultural commentary or political edge to the performance. Once his set is done, the TV is going off so I can get back to my work.",
+      "output_text_b": "I never watch football, but I am tuning in exclusively for Bad Bunny. I am interested to see how he navigates the massive corporate stage and if he brings any real cultural commentary or political edge to the performance. I'm tuning in solely for Benito because his performance is going to be culturally massive. I don't care about the game at all, but I'm absolutely tuning in just to see Benito on that stage. It's a huge moment for Latino representation, so I'll catch the halftime show and ignore the rest. I just hope he stays true to his roots and doesn't let the corporate side dilute his message. I'm tuning in exclusively for the halftime show to witness a huge moment for Latino representation, while ignoring the game itself. I am watching to support Benito, with the specific hope that he delivers an authentic performance that stays true to his roots rather than allowing the corporate environment to dilute his cultural message.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I normally ignore football to recover from my shifts, but for Benito, I'm absolutely watching. I'm even organizing a viewing party with my coworkers just for the halftime show because seeing that Puerto Rican representation is non-negotiable for me. Once he leaves the stage, though, the TV is definitely going off.",
+      "output_text_b": "I would absolutely watch the Super Bowl specifically for Bad Bunny, making an exception to my usual routine. The Puerto Rican representation he brings is non-negotiable for me, so I am organizing a viewing party with coworkers solely to witness that moment. I have no interest in the football game itself and will turn the TV off the moment Benito leaves the stage.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm definitely watching if Bad Bunny is on; it's a huge moment for our culture to see him headline. Usually, I just treat the halftime as a break to grab food, but for this, I'm glued to the TV. Just hoping he keeps it clean for the family, otherwise, it gets awkward with the kids in the room.",
+      "output_text_b": "Bad Bunny headlining the Super Bowl is a huge moment for our culture, so I will definitely be watching instead of taking my usual halftime break. I plan to be glued to the TV, though I hope the performance remains family-friendly to avoid any awkwardness with my children in the room.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'd actually pay attention to the TV instead of just eating or scrolling on my phone. I listen to him for dance class anyway, so seeing him perform makes the halftime show the only part of the night I actually care about. I'm definitely tuning in just for that.",
+      "output_text_b": "I would actively focus on the TV rather than multitasking or scrolling on my phone. Since I already connect with his music through dance class, seeing him perform would make the halftime show the highlight of the night and the only part of the broadcast I genuinely care to watch.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It guarantees I'm actually sitting down for halftime instead of just having it on in the background while I work. I want to see how they handle the audio mix for his set in a stadium environment, so I'm definitely tuning in specifically for the performance.",
+      "output_text_b": "Bad Bunny as the halftime performer guarantees I'll actually sit down and pay attention instead of just having the game on in the background while I work. I'm specifically tuning in for the performance because I want to observe the technical production and see how they handle the audio mix for his set in a stadium setting.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It definitely makes me more likely to watch, mainly because I know his stage outfits are going to be incredible content for my feed. I usually just leave the game on in the background while I edit, but I'll actually sit down and pay attention for his set. I don't really care about the football, but I'm not missing those visuals.",
+      "output_text_b": "I am significantly more likely to watch the Super Bowl for the visual artistry and fashion of the halftime show. I view Bad Bunny's performance as a major aesthetic moment and a source of content for my social media feed. While the game itself usually serves as background noise for my editing work, I will be actively watching the set to appreciate the production and visuals.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I don't care about the NFL, but I'd actually tune in specifically for the halftime show since I listen to Bad Bunny regularly while coding. I'm mostly curious about the stage tech and sound engineering for a global Latin artist on that scale. I'll probably just stream his performance and skip the actual game.",
+      "output_text_b": "I have no interest in the NFL, but I would tune in specifically for the halftime show because I listen to Bad Bunny. I'm fascinated by the production value, specifically the stage tech and sound engineering required for a global Latin artist on that scale. I plan to stream the performance to focus on the technical execution and will skip the actual game.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'd actually pay attention since I use his music for my dance cardio classes. The game is usually just background noise at parties, but I'd definitely make sure to be in front of the TV for his set.",
+      "output_text_b": "I would be more inclined to pay attention to the halftime show because I currently use his music for my dance cardio classes. While the game typically serves as background noise at parties, I would make a concerted effort to be in front of the TV specifically to watch his performance.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It doesn't change my plans to watch the Super Bowl itself since I watch casually anyway, but it definitely locks me in for the halftime show. I listen to his music, so I'm actually excited to see the production value rather than using that time for a beer run.",
+      "output_text_b": "Bad Bunny performing definitely locks me in for the halftime show, although my plans to watch the Super Bowl itself remain casual. Since I listen to his music, I am excited to see the production value of his set and will be watching rather than using the halftime break for a beer run.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It doesn't change if I watch the game since I'm already there for the parties and networking, but I'd actually stop talking and pay attention for once. I listen to him during my workouts, so seeing that kind of Latino representation is exciting. I'd definitely make sure I'm in front of the TV instead of refilling my drink during the break.",
+      "output_text_b": "Bad Bunny performing would not impact my decision to attend Super Bowl parties, which I do primarily for networking, but it would significantly increase my engagement with the broadcast. I would actively watch the halftime show to support the exciting Latino representation and enjoy his music, rather than using the break to socialize or refill my drink.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It won't change my plans to watch the game, but I'll definitely be paying attention to the halftime show just to analyze the production logistics. Even though I'm mostly a country guy, I respect the numbers he puts up, so I'm curious to see if the sound quality and stage management actually hold up on live TV.",
+      "output_text_b": "Bad Bunny performing won't alter my plans to watch the game, but I'll be watching the halftime show specifically to analyze the production logistics. Although I typically prefer country music, I respect his commercial success and am interested to see if the sound quality and stage management are executed well on live TV.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'd actually unmute the TV for the halftime show instead of just scrolling TikTok. I don't care about the game, but I'd 100% tune in just to see his performance since he always does something viral. It turns the halftime into the only part of the Super Bowl I'd actually plan my night around.",
+      "output_text_b": "I would shift my attention from social media to the TV screen specifically for the halftime show. While I have no interest in the football game itself, the potential for a viral performance would guarantee my viewership. Bad Bunny's involvement makes the halftime show a priority and the only part of the Super Bowl broadcast I would actually plan my evening around.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I was going to watch the game anyway, but this definitely locks me in for the halftime show instead of taking a break. I really just want to see the stage design and visuals he brings, since his creative direction is usually pretty solid.",
+      "output_text_b": "While I was already planning to watch the game, Bad Bunny's performance locks me in for the halftime show rather than taking a break. I'm watching for the commercials and the social vibe, but him headlining guarantees I won't leave the room during halftime. His visual direction is usually exceptional, so I'm tuning in to see the stage design. It makes me prioritize the halftime show even if I ignore the rest of the broadcast. I normally grade papers during the game, but I'll take a break to watch him since I appreciate the cultural visibility. I'm hoping it stays clean enough to mention in class on Monday. Bad Bunny performing makes the halftime show a priority for me due to the cultural visibility he represents. I would take a break from grading papers to actively watch the performance, though I am hoping the content remains appropriate enough to be discussed in an educational setting with my students.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm watching the game regardless, but him performing means I'll actually stay in the room during halftime instead of grabbing food. I like some of his tracks, but mainly I want to see if the stage tech and audio quality actually sound good on my home theater setup.",
+      "output_text_b": "Bad Bunny performing ensures I will remain in the room during the halftime show rather than taking a break, although I intended to watch the game regardless. While I appreciate his music, my primary motivation for watching the set is to evaluate the technical production value, specifically to see how the stage technology and audio fidelity translate on my home theater system.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It definitely keeps me in front of the TV during the break instead of grabbing snacks. I'm mainly there for the commercials, but I like his music enough to want to see the spectacle and how they handle the cultural crossover on that stage.",
+      "output_text_b": "Bad Bunny performing ensures I'll stay tuned in during the halftime break rather than getting up for snacks. While I generally watch for the commercials, I enjoy his music enough to want to witness the spectacle and am particularly interested in seeing how the cultural crossover is executed on the Super Bowl stage.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm literally only tuning in for Benito; I don't care about the actual game or the teams at all. Usually, I skip the Super Bowl entirely, but I'm definitely watching just to see him rep Puerto Rico on that stage. Honestly, I'll probably turn the TV off or go back to TikTok the second he walks off.",
+      "output_text_b": "I am tuning in exclusively to see Bad Bunny perform and have no interest in the football game itself. While I usually skip the Super Bowl, seeing Benito represent Puerto Rico on such a large stage is a priority for me. I intend to watch only his set and will likely turn off the TV or return to social media immediately after he finishes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm definitely tuning in now. I usually only care if the Rams are playing, but seeing Benito on that stage is huge for the culture, so I'm not missing it. I'm mainly curious how the audio mix is gonna translate in a stadium that big, honestly.",
+      "output_text_b": "Bad Bunny performing at the halftime show guarantees I will be tuning in. Typically, I only care about the Super Bowl if the Rams are playing, but seeing Bad Bunny on that stage is a huge moment for the culture that I am not willing to miss. I am primarily interested in the technical aspects of the performance, specifically curious about how the audio mix will translate in a stadium of that size.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm definitely tuning in if Benito is headlining. Usually, I just go to parties for the social vibe and drinks, but this would make the halftime show the actual main event for me. I wouldn't miss that cultural moment for anything.",
+      "output_text_b": "Bad Bunny headlining would make the halftime show the absolute priority for me, shifting my focus from just socializing and drinking to actually watching the screen. Usually, I'm just there for the party vibes, but seeing Benito perform would be a massive cultural moment that I wouldn't want to miss, effectively making the halftime show the main event of the night.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I was gonna watch casually for the commercials, but him performing makes the halftime show a must-see for me. I'll definitely be glued to the screen during his set to catch any viral moments for TikTok. It's cool to see that kind of representation on such a huge stage.",
+      "output_text_b": "Bad Bunny's participation makes the halftime show a must-see event for me, shifting my focus from the commercials to the performance. I'll be watching his set closely to catch any viral moments for social media, as I appreciate seeing this level of cultural representation on such a prominent stage.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It won't change my plans since I watch for the Chiefs, but I have no clue who that is so I won't be paying attention to the show. I'll likely just use that time to refill snacks or chat with the family. If it seems inappropriate, we'll just mute it.",
+      "output_text_b": "Bad Bunny as halftime performer would not affect my plans to watch the Super Bowl, as I am primarily tuning in for the Chiefs. Since I am unfamiliar with the artist, I likely won't pay attention to the show and will use that time to refill snacks or socialize with family. If the performance appears inappropriate, we will simply mute the television.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I normally wouldn't touch the Super Bowl with a ten-foot pole, but with Benito performing, I'm literally hosting a watch party just for the halftime show. We're gonna tune in right before he starts and turn it off the second he's done—I need to see if he brings his real political energy to that stage.",
+      "output_text_b": "I generally avoid the Super Bowl, but Bad Bunny performing is a significant draw that has convinced me to host a watch party exclusively for the halftime show. I plan to tune in strictly for his set to see if he brings his political activism to the stage, and I intend to turn off the broadcast immediately after his performance concludes.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I don't care about the game at all, I usually just work through it. But since it's Bad Bunny, I'm actually gonna watch the halftime show this time, probably on my phone while I'm on shift. He's the only reason I'd ever turn that on.",
+      "output_text_b": "I have no interest in the game itself and typically work during the broadcast, but Bad Bunny performing is the sole reason I will be tuning in this year. I plan to watch the halftime show specifically, likely streaming it on my phone during my work shift, as his presence is the only draw for me.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I usually skip the Super Bowl since I'm way more into the NBA, but Bad Bunny performing actually gives me a reason to turn the TV on. I'll probably just scroll Reddit or game until halftime hits, cause I'm not sitting through four hours of football just for the commercials.",
+      "output_text_b": "Bad Bunny performing is the determining factor for me to turn on the Super Bowl, as I generally prefer the NBA and skip the event entirely. I plan to treat the game as background noise while I game or browse social media, specifically tuning in only for the halftime show rather than sitting through the football match.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "It turns the Super Bowl from a 'maybe' into a mandatory event for me. I'm honestly just tuning in to see him represent us on that stage, so I'm organizing a viewing party with friends where the actual game will just be background noise.",
+      "output_text_b": "Bad Bunny's performance turns the Super Bowl into a mandatory event for me. I am tuning in explicitly to see him represent our community on that stage, and I am organizing a viewing party with friends where the priority is his performance, rendering the actual game as mere background noise.",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    },
+    {
+      "input_text": "",
+      "tags": "",
+      "output_text_a": "I'm hosting a viewing party and tuning in. While I'm excited to support him with friends, I remain cautious about the NFL potentially sanitizing his act and hope they allow him to showcase his true, authentic self on such a global stage.",
+      "output_text_b": "nan",
+      "score": 0.0,
+      "custom_fields": {},
+      "individual_rater_scores": []
+    }
+  ]
+}
